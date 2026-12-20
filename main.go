@@ -20,8 +20,9 @@ func main() {
 	glog.SetupDefaultSlog()
 
 	app := &cli.Command{
-		Name:  "seploy",
-		Usage: `Securely deploy containers to remote hosts`,
+		Name:        "seploy",
+		Usage:       `Securely deploy containers to remote hosts`,
+		Description: `Source: https://github.com/ysmood/seploy`,
 		Version: func() string {
 			if version != "" {
 				return version
